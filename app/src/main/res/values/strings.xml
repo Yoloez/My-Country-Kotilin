@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MyCountry</string>
+    <array name="provinces">
+        <item>Jawa Barat</item>
+        <item>Jawa Timur</item>
+        <item>Jakarta</item>
+        <item>Pemalang</item>
+        <item>Yogyakarta</item>
+    </array>
+</resources>
